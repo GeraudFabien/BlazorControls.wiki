@@ -16,7 +16,6 @@ Comment connaitre la complexité en ammont du projet avec aucune exigence ?
   - Complexe 5
   - Trés complexe 13 semble extrémement simple sur le POC si sa semblé complexe il faut garder un temps qui pour le coup n'est même pas un risque. J'appelle sa un temps de dépendence et de gestion de cas. Et de mon expérience se delta arrive 100% du temps il est due au fait que la solution (attention je ne parle pas forcément d'une lib) va surement avoir des limitations que l'on ne voit pas dans le poc ou être plus complexe pour développer les trucs a coté, ou que le dev doit apprendre a jouer avec pour l'adapter, le fait que de cette complexité ce cache trés souvent des cas à gérer auquelle on ne peut pas penser avant le développement, .... Le Poc ne fait que prouvé que c'est possible il ne doit pas amené à diminuer le chiffrage c'est une erreur que l'on fait beaucoups trop.)
 
-
 # Quel est ton job?
 
 ## Testeur
@@ -88,3 +87,46 @@ revue de code
 
 
 
+# Qu'est-ce que tu as oublié ?
+## L'école
+Souvent quand tu commence dans le millieux pro il arrive que tous ceux qui t'entoure te dise "A ce que tu as apris à l'ecole sa ne marche pas en pro car tout les projets on leurs spécificité". Juste garde en tête une chose : 
+ - L'informatique à plus de 60 ans. La POO as plus de 50 ans. L'informatique à pris le monde dans les années 90. Et la plus part des conventions qui font le management projet n'ont pas bougé depuit 20 ans et viennent de toutes ces années d'expériences.
+ - Les conventions n'ont pas été faites par un mec de sont coté. Mais par le principe de l'intellegence collective. Avec du try and die. 
+ - Elles ont un seul et unique but être le plus flexible possible. Afin de faire un sorte que quand ton application évolue d'une maniére qui n'était pas prévue à la base cela continue à fonctionner.
+
+ Alors quand un mec vient te dire que pour ton projet les conventions/pattern/"connaissance scholaire générale" de base ne marche. Dite vous qu'il y as juste 99.9 pourcent de chance que le projet ce passe mal. Et je vous souhaite bonne chance.
+ De mon experience c'est que j'ai souvent entendue cette phrase dans des projets ou justement le fais que X ne soit pas en place est le plus gros probléme.
+ Mon exemple le plus commun est les test et les specs. On va souvent vous dire qu'il ne faut pas en faire car sa prend du temps et que du temps c'est de l'argent. Mais en fait (en particulier les test) ces deux outils existe pour gagner du temps. Alors les suprimer (ou les baclé) pour gagner du temps et plus que contre productif. C'est deux éléments vous pouvez êtres sur que dans facilement 80% pourcents des cas les avoirs de maniére ne serait-ce que eratique vous feras perdre beaucoups de temps.
+
+ Je vous conceille de ne jamais oublié ce que l'on vous as apris et de vous demander pourquoi sa ne s'applique pas à votre projet. Vous pouvez être trés agréaglement surpris sur comment les régles s'agence entres elle pour résoudre les problémes complexe et rester simple.
+
+## L'équipe 
+Il existe une phrase qui souvent est mal comprise par les dev mais qui est aussi importantes que complexe à expliqué. Cette phrase c'est "un dev ne travaille jamais seul". En gros sa veut dire qu'un dev travaille avec :
+ - Les prédécésseur si il y as.
+ - Son propre passé et on futur : Souvent quand on relis son code on as l'impression de ne pas ce reconnaitre. En effet chaque dev à ces petits truc qui sont une sorte d'emprunte. Donc documenter, aeré bref travailler proprement c'est aussi ce respecter.  
+ - C'est succésseur : On retient la phrase "Develloppeur comme si un psychopathe qui sais où tu habite reprendras ton code"
+ - Son client (passé, présent et futur) : Comprendre le fonctionnel accepté de communiqué. Donner sont avis et des conceille. Peut-importe le type de projet le dev est celui qui voit la tache de la maniére la plus unitaire. Sont avis peut donc être trés intéressant. Il ne faut pas avoir peur de le retourné.
+ - Son Testeur : Comme pour son client
+
+ Résultat on attend au dev de communiqué réguliérement. Il faut donc être dans un environnement propice à la communication. Il faut l'encourager au maximum la simplifié, la persisté et l'indexé
+
+ ## Imposteur ?
+<details><summary>Cette explication est trés complexe c'est un sujet un peut plus ressenti personel que je n'ai pas su expliquer</summary>
+<p>
+Deux effet agisse chez les dev. Dunning-Kruger et ce que j'appelle le [Phony noise](https://www.hanselman.com/blog/ImAPhonyAreYou.aspx). Cep qui est interressent en informatique ces que ces deux effects peuvent être combiné ce qui je trouve est assez incroyable. Cette impression de savoir ce que tu dois faire mieux que les autres, de gérer d'avoir confiance tout en te rendant compte que tu ne sais rien et que tu est un null. Je pense que seul le monde de l'informatique peut assemblé ces deux impressions au même moment. Pourquoi ? Parceque même l'action la plus simple en informatique demandé un doctora juste pour maitriser toute les subtilités. Si vous ne comprennez pas cette phrase je vais vous donnez des verités qui sont folle:
+ - On ne peut pas définir la taille d'un dossier et on ne peut pas connaitre la taille d'un fichier. La taille donné par l'OS est une taille estimé.
+ - La sauvegarde d'un fichier est un processus ultra complexe qui à couté des milliard à développer pendant des annés. Et pourtant il est encore loins d'être parfait et je ne parle même pas de segmentation/pagination de fichier.
+ - Personne ne sais comment une OS marche dans le detail même pas les développeur eux même. Il y as trop d'interaction.
+ - Faire un ctrl+Z est hyper complexe et long
+ - Si on affiché simplement les caractéres à l'ecrand directement sans les otpimisations même le plus puissant des super calculateurs ne ferais pas tourner word.
+
+Chacun de ces sujets semble on ne peut plus simple et pourtant ils sont on ne peut plus complexe. Chacun pourrais être des sujets des doctorats à eux tous seul tellement ils sont complexes. Et pour tant on as essayé de les simplifié pour obtenir quelque chose de simple. Et c'est sa qui fait cet effet de sur confiance. En effet quand vous prennez un project il n'ai pas rare en temps que développeur que vous metiez le client dans une situation où ses methodes de travail ne marche pas. En effet on fonctionne en utilisant une methode de travaille qui pour lui semble marchais tout le temps car dans la logique sa devrait être le cas mais en fait non. Pour donner un exemple et evite de vendre des info de mes client je vais prendre un sujet d'actu les masques. 
+>En theorie un masque protége contre le virus c'est pour sa qu'ils ont été créer et si on réfléchit rapidement à leur fonctionnement c'est logique. Sauf que des etudes au Japon (où il est fortement utilisé) on montrés l'effet inverse. Pourquoi ? En fait c'est trés simple le masque commercial n'empéche qu'une partie des microbe de rentré. par contre il les empéchent tous de sortir. Hors le corps humain est en lutte constente avec eux. Ce qui améne le masque à devenir une soupe de bactérie et virus. Ce qui diminue drastiquement les défenses imunitaires... Pour éviter cela dans le millieux medical il change le masque trés réguliérement il est rare qu'ils en garde un plus d'une heure sauf oublie ou pénurie. De plus le masque ce remplit des particules qui ont été bloqué. Ainsi il faut aussi savoir le retirer sinon il n'auras qu'un effet néfaste.  
+Cela met en valeur que ce phénoméne de "c'est logique régit" comment on travaille. Sauf que quand on fait un logiciel c'est phénoméne qui sont border line remonte. Ainsi quand ton client te donne ton cahier des charges il va des fois ce rendre compte que sa méthode de travail l'impacte lui même. Le fait de devoir analyse tout ce cas commun et moins commun toute la journé et au final de conceiller le client va donner cet impression de confiance.
+L'idée de surconfiance viens du fait que tout les domaines sont complexe et qu'en temps que dev tu rentre tellement dans le détails du fonctionnement que tu apprend plein de choses. Mais le domaine est tellement complexe que tu va pouvoir mélanger la confiance avec l'inconfiance.
+</p>
+</details>
+
+L'idée générale est que l'on as des domaines si titanesque que dire que l'on maitrise serais fou. On est tous des imposteurs qui savent plein de chose mais qui au final ne savent rien. C'est pour sa qu'il est important d'avoir des gens spécialisé. Car rien n'est simple et ce n'est pas parceque sa marche que sa marche.
+
+ 
